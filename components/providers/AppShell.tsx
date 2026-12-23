@@ -14,6 +14,7 @@ import { Building2, Check, Hammer, Home, Phone, Shield, UserCheck, X } from "luc
 import KD360CallButton from "@/components/ui/KD360CallButton";
 import KD360Logo from "@/components/ui/KD360Logo";
 import ChatEnquiryWidget from "@/components/ui/ChatEnquiryWidget";
+import WhatsAppFloatingButton from "@/components/ui/WhatsAppFloatingButton";
 import truckHero from "@/assets/images/kd360-truck-hero.png";
 import { KD360_PHONE_DISPLAY, KD360_TEL_HREF } from "@/lib/kd360-contact";
 
@@ -271,6 +272,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
           <KD360CallButton />
           <ExpertCallPopup />
           <ChatEnquiryWidget />
+          <WhatsAppFloatingButton />
         </>
       )}
       {children}
