@@ -1,8 +1,9 @@
 "use client";
 
 import Image from "next/image";
-import { ArrowRight, MapPin, Star, Phone, CheckCircle2, ShieldCheck, Box, Clock, Layers } from "lucide-react";
-import { KD360_PHONE_DISPLAY, KD360_TEL_HREF } from "@/lib/kd360-contact";
+import { ArrowRight, MapPin, Star, CheckCircle2, ShieldCheck, Box, Clock, Layers } from "lucide-react";
+import WhatsAppIcon from "@/components/ui/WhatsAppIcon";
+import { KD360_WHATSAPP_HREF } from "@/lib/kd360-contact";
 import heroDarkBuildings from "@/assets/images/landing/hero-dark-buildings.png";
 import cardExperts from "@/assets/images/landing/card-experts.png";
 import cardMaterials from "@/assets/images/landing/card-materials.png";
@@ -73,11 +74,13 @@ export default function HeroSection({ onSendEnquiry }: HeroSectionProps) {
                 Get a Free Consultation <ArrowRight className="h-4 w-4" strokeWidth={2.5} />
               </button>
               <a
-                href={KD360_TEL_HREF}
+                href={KD360_WHATSAPP_HREF}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2.5 rounded-xl border border-border bg-card px-6 py-3.5 text-sm font-bold text-foreground backdrop-blur-md transition-all hover:border-primary/50 hover:bg-accent shadow-sm"
               >
-                <Phone className="h-4 w-4 text-primary" />
-                <span>Call Now: +91 {KD360_PHONE_DISPLAY}</span>
+                <WhatsAppIcon className="h-4 w-4 text-primary" />
+                <span>Connect on WhatsApp</span>
               </a>
             </div>
 
