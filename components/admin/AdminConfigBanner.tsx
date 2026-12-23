@@ -1,7 +1,5 @@
-import { isDataLayerConfigured } from "@kattadam/data-layer";
-
+/** Shown when the server reports KATTADAM_API_URL is missing (see app/admin/layout.tsx). */
 export default function AdminConfigBanner() {
-  if (isDataLayerConfigured()) return null;
   return (
     <div className="bg-amber-50 border-b border-amber-200 text-amber-950 px-4 py-3 text-sm">
       <strong className="font-semibold">Backend not configured.</strong> Set{" "}
