@@ -7,7 +7,13 @@ import AdminMobileNav from "@/components/admin/AdminMobileNav";
 import AdminSidebar from "@/components/admin/AdminSidebar";
 import { isAdminClientAuthed } from "@/lib/admin-auth-client";
 
-export default function AdminLayoutShell({ children }: { children: React.ReactNode }) {
+export default function AdminLayoutShell({
+  children,
+  apiConfigured,
+}: {
+  children: React.ReactNode;
+  apiConfigured: boolean;
+}) {
   const path = usePathname();
   const router = useRouter();
   const isLoginRoute = path === "/admin/login";
@@ -51,7 +57,7 @@ export default function AdminLayoutShell({ children }: { children: React.ReactNo
 
   return (
     <>
-      <AdminConfigBanner />
+      {!apiConfigured && <AdminConfigBanner />}
       <div className="min-h-screen flex flex-col md:flex-row bg-cement-50">
         <AdminMobileNav />
         <AdminSidebar />
